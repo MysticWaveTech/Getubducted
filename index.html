@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Circuit Jack Method — Radionics Kinetic Launch</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box}
+    html{color-scheme:dark light}
+    body{
+      margin:0; font-family:system-ui, sans-serif; color:#fff; background:#0c0f14; overflow-x:hidden;
+    }
+    .wrap{max-width:1100px; margin:auto; padding:20px;}
+    .hero{
+      position:relative; display:grid; place-items:center; min-height:80vh; border-radius:1.25rem; overflow:hidden;
+    }
+    /* Kinetic vortex */
+    .vortex{
+      position:absolute; inset:0; display:grid; place-items:center; z-index:-1;
+    }
+    .pulse{
+      width:600px; height:600px; border-radius:50%;
+      background:radial-gradient(circle, rgba(255,46,46,0.85) 0%, rgba(255,184,107,0.45) 60%, transparent 80%);
+      animation:spin 30s linear infinite, breathe 6s ease-in-out infinite;
+      box-shadow:0 0 60px rgba(255,46,46,0.5), inset 0 0 40px rgba(255,184,107,0.4);
+    }
+    @keyframes spin { to { transform:rotate(360deg);} }
+    @keyframes breathe { 0%,100%{transform:scale(1);} 50%{transform:scale(1.05);} }
+
+    /* Title & text */
+    h1{font-size:2.5rem; font-weight:900; text-transform:uppercase; margin:0;}
+    h2{font-size:1.2rem; font-weight:400; margin:0.5rem 0 0;}
+
+    /* Badges */
+    .badge{
+      position:absolute; top:1rem; left:1rem; background:linear-gradient(180deg,#a9e06f,#7dd35a); color:#1b3a18; padding:0.4rem 0.75rem; border-radius:0.6rem; font-weight:800; text-transform:uppercase;
+    }
+    .vertical{
+      position:absolute; right:1rem; top:20%; writing-mode:vertical-rl; text-orientation:mixed; font-weight:900; color:#f1c2ff;
+    }
+
+    /* Link button */
+    .action{
+      margin-top:2rem; display:inline-block; background:#ff2e2e; color:#fff; padding:0.75rem 1.5rem; font-weight:700; border-radius:0.5rem; text-decoration:none; box-shadow:0 4px 12px rgba(0,0,0,0.4);
+    }
+    .action:hover{background:#ff4a4a;}
+
+    footer{
+      text-align:center; margin-top:2rem; font-weight:900; letter-spacing:0.15em; text-transform:uppercase;
+    }
+    /* Hidden mantra layer */
+    .visually-hidden{position:absolute!important; height:1px; width:1px; overflow:hidden; clip:rect(1px,1px,1px,1px); white-space:nowrap}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <div class="vortex">
+        <div class="pulse"></div>
+      </div>
+      <div class="badge">© Increasing All Aspects</div>
+      <div class="vertical">Radionics</div>
+      <div>
+        <h1>Thrust Strong And Hard™</h1>
+        <h2>For viable significance in components</h2>
+        <a class="action" href="https://ko-fi.com/therealbeyond" target="_blank" rel="noopener">Visit TheRealBeyond</a>
+      </div>
+      <div class="visually-hidden">
+        Mantras for the non-physical collective to load in with mimicry-aware contact and archon lock protection.
+      </div>
+    </section>
+    <footer>
+      TO TAKE OVER THE WORLD
+    </footer>
+  </main>
+</body>
+</html>
